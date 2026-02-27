@@ -7,12 +7,12 @@
 # server process.
 
 # Basic Site Settings
-locale                   : "zh-CN"
+locale                   : "en-US"
 site_theme               : "default" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
-title                    : "张明 | Ming Zhang"
+title                    : "Zeyuan Liu"
 title_separator          : "-"
-name                     : &name "张明 (Ming Zhang)"
-description              : &description "张明的学术主页 - 计算机科学研究者，专注于机器学习与自然语言处理"
+name                     : &name "Zeyuan Liu"
+description              : &description "Zeyuan Liu's academic homepage - Researcher in Reinforcement Learning, NLP, and Agentic AI"
 url                      : https://sand-nine.github.io
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "sand-nine/sand-nine.github.io"
@@ -23,25 +23,25 @@ repository               : "sand-nine/sand-nine.github.io"
 author:
   # Biographic information
   avatar           : "profile.png"
-  name             : "张明 (Ming Zhang)"
+  name             : "Zeyuan Liu"
   pronouns         : "he/him"
-  bio              : "计算机科学博士，专注于机器学习与自然语言处理研究"
-  location         : "北京, 中国"
-  employer         : "北京大学"
+  bio              : "Industry Researcher at Meituan. M.S. from Tsinghua University."
+  location         : "Beijing, China"
+  employer         : "Meituan"
   uri              : # URL
-  email            : "mingzhang@pku.edu.cn"
+  email            : ""
 
   # Academic websites
   academia         : # URL
-  arxiv            : "https://arxiv.org/search/?query=ming+zhang&searchtype=author"
-  googlescholar    : "https://scholar.google.com/citations?user=XXXX"
+  arxiv            : # URL
+  googlescholar    : # URL
   inspire-hep      : # URL
   impactstory      : # URL
-  orcid            : "https://orcid.org/0000-0000-0000-0000"
+  orcid            : # URL
   semantic         : # URL
   ssrn             : # URL
   pubmed           : # URL
-  researchgate     : "https://www.researchgate.net/profile/Ming-Zhang"
+  researchgate     : # URL
   scopus           : # URL
   zotero           : # URL
 
@@ -65,7 +65,7 @@ author:
   keybase          : # Username
   instagram        : # Username
   lastfm           : # Username
-  linkedin         : "mingzhang"
+  linkedin         : # Username
   mastodon         : # URL
   medium           : # URL
   pinterest        : # Username
@@ -73,22 +73,20 @@ author:
   steam            : # Username
   telegram         : # URL
   tumblr           : # Username
-  twitter          : "mingzhang_ml"
+  twitter          : # Username
   vine             : # Username
   weibo            : # Username
   wikipedia        : # Username
   xing             : # Username
   youtube          : # Username
-  zhihu            : "ming-zhang-ml"
+  zhihu            : # Username
 
 # Publication Category - The following the list of publication categories and their headings
 publication_category:
-  books:
-    title: 'Books'
-  manuscripts:
-    title: 'Journal Articles'    
   conferences:
     title: 'Conference Papers'
+  preprints:
+    title: 'Preprints'
 
 # Site Settings
 teaser                   :  # filename of teaser fallback teaser image placed in /images/ for social media previews

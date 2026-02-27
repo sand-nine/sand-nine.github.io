@@ -1,42 +1,30 @@
 ---
 permalink: /
-title: "关于我"
+title: "About"
 author_profile: true
 redirect_from:
   - /about/
   - /about.html
 ---
 
-我是张明，[北京大学](https://www.pku.edu.cn/)计算机科学与技术学院的助理教授。我于2020年在清华大学获得计算机科学博士学位，师从李华教授。
+I am Zeyuan Liu, an Industry Researcher at [Meituan](https://www.meituan.com/). I received my M.S. degree in Electronic Information from [Tsinghua University](https://www.tsinghua.edu.cn/en/) in 2025, advised by Prof. Xiu Li. Before that, I obtained my B.S. degree in Automation from Tsinghua University in 2022, with a minor in Fine Arts (game development).
 
-## 研究方向
+## Research Interests
 
-我的研究兴趣包括：
+- **Reinforcement Learning**: Offline RL, model-based RL, score-based methods
+- **Natural Language Processing**: Large language models, world models
+- **Agentic AI**: Memory-augmented LLM agents, exploratory agents
+- **Diffusion Models**: Diffusion-based methods for RL and generation
 
-- **机器学习**：深度学习理论与优化方法
-- **自然语言处理**：大语言模型、文本生成与理解
-- **知识图谱**：知识表示学习、图神经网络
-- **AI for Science**：将人工智能方法应用于科学发现
+## News
 
-## 最新动态
+- **2025** - One paper accepted at **ICLR 2025**
+- **2025** - One paper accepted at **NAACL 2025** (Oral)
+- **2025** - One paper accepted at **NeurIPS 2025**
+- **2025** - One paper accepted at **AAMAS 2025**
+- **2024** - One paper accepted at **NeurIPS 2024**
+- **2024** - One paper accepted at **AAMAS 2024** (Poster)
 
-- **2025.01** - 一篇论文被 ICLR 2025 录用
-- **2024.09** - 获得国家自然科学基金青年项目资助
-- **2024.07** - 两篇论文被 ACL 2024 录用
-- **2024.05** - 受邀在 VALSE 2024 做特邀报告
-- **2024.01** - 一篇论文被 AAAI 2024 录用
+## Contact
 
-## 教育背景
-
-- **博士**，计算机科学与技术，清华大学，2015–2020
-- **学士**，计算机科学与技术，北京大学，2011–2015
-
-## 招生信息
-
-我课题组每年招收 2-3 名硕士/博士研究生，欢迎对机器学习和自然语言处理感兴趣的同学联系我。请将简历和成绩单发送至 [mingzhang@pku.edu.cn](mailto:mingzhang@pku.edu.cn)。
-
-## 联系方式
-
-- **邮箱**：mingzhang@pku.edu.cn
-- **办公室**：北京大学理科二号楼 2318 室
-- **地址**：北京市海淀区颐和园路5号 北京大学 100871
+- **Email**: (to be updated)

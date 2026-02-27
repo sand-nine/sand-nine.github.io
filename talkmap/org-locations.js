@@ -1,22 +1,22 @@
 var addressPoints = [
   [
-    "Talk 2 on Relevant Topic in Your Field<br />London School of Testing; London, UK",
-    51.4893335,
-    -0.14405508452768728
+    "Efficient Knowledge Graph Reasoning via Adaptive Path Selection<br />AAAI 2024; Vancouver, Canada",
+    49.2608724,
+    -123.113952
   ],
   [
-    "Tutorial 1 on Relevant Topic in Your Field<br />UC-Berkeley Institute for Testing Science; Berkeley, CA, USA",
-    37.8708393,
-    -122.272863
+    "\u56fe\u795e\u7ecf\u7f51\u7edc\u5728\u77e5\u8bc6\u56fe\u8c31\u63a8\u7406\u4e2d\u7684\u5e94\u7528<br />\u5317\u4eac\u4eba\u5de5\u667a\u80fd\u5b66\u672f\u5cf0\u4f1a 2023; \u5317\u4eac, \u4e2d\u56fd",
+    39.9057136,
+    116.3912972
   ],
   [
-    "Conference Proceeding talk 3 on Relevant Topic in Your Field<br />Testing Institute of America 2014 Annual Conference; Los Angeles, CA, USA",
-    34.0536909,
-    -118.242766
+    "\u5927\u8bed\u8a00\u6a21\u578b\u4e2d\u7684\u77e5\u8bc6\u7f16\u8f91\u4e0e\u53ef\u9760\u63a8\u7406<br />VALSE 2024; \u91cd\u5e86, \u4e2d\u56fd",
+    30.05518,
+    107.8748712
   ],
   [
-    "Talk 1 on Relevant Topic in Your Field<br />UC San Francisco, Department of Testing; San Francisco, CA, USA",
-    37.7792588,
-    -122.4193286
+    "Towards Reliable Knowledge Editing in Large Language Models<br />ACL 2024; Bangkok, Thailand",
+    13.7524938,
+    100.4935089
   ]
 ];
